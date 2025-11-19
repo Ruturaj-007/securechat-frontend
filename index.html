@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔒 SecureChat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Screen -->
+    <div class="login-container" id="login-container">
+        <div class="login-box">
+            <h1 class="login-title">🔒 SecureChat</h1>
+            <p class="login-subtitle">Private & Secure Real-Time Chat</p>
+            <form id="login-form" class="login-form">
+                <input type="text" id="username" placeholder="Enter your name" required>
+                <input type="text" id="room-id" placeholder="Enter room code" required>
+                <button type="submit">Join Room</button>
+                <p class="login-hint">💡 Share the same Room ID with friends to chat privately</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chat Screen -->
+    <div class="chat-screen" id="chat-screen">
+        <div class="chat-header">
+            <div class="room-info">
+                <h2>Room: <span id="current-room"></span></h2>
+                <p>👥 Online: <span id="online-count">0</span></p>
+            </div>
+            <button id="leave-room" class="leave-btn">Leave Room</button>
+        </div>
+
+        <div class="chat-messages" id="chat-messages"></div>
+
+        <form id="chat-input-form" class="chat-input-form">
+            <input type="text" id="chat-input" placeholder="Type your message...">
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="https://securechat-backend-n739.onrender.com/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
